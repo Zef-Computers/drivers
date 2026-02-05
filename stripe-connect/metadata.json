@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "organization": "Stripe Skills",
+  "date": "February 2026",
+  "abstract": "Build marketplace and platform payment flows with Stripe Connect: connected accounts (Standard, Express, Custom), onboarding, charge flows (direct, destination, SCT), platform fees, payouts, OAuth, and compliance. Covers account type selection, fund routing, statement descriptors, refunds, cross-border considerations, and webhook integration.",
+  "references": [
+    "https://docs.stripe.com/connect",
+    "https://docs.stripe.com/connect/accounts",
+    "https://docs.stripe.com/connect/charges",
+    "https://docs.stripe.com/connect/onboarding",
+    "https://docs.stripe.com/connect/collect-then-transfer-guide",
+    "https://docs.stripe.com/connect/payouts",
+    "https://docs.stripe.com/connect/oauth-reference",
+    "https://docs.stripe.com/connect/required-verification-information"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "organization": "Stripe Skills",
+  "date": "February 2026",
+  "abstract": "Build embedded financial services with Stripe Treasury: financial accounts, money movement (ACH, wire, internal transfers), card issuing with spending controls, crypto onramp, FDIC deposit insurance, compliance requirements, and transaction reconciliation. Covers the full BaaS (Banking-as-a-Service) stack for platforms using Stripe Connect.",
+  "references": [
+    "https://docs.stripe.com/treasury",
+    "https://docs.stripe.com/treasury/financial-accounts",
+    "https://docs.stripe.com/treasury/money-movement",
+    "https://docs.stripe.com/issuing",
+    "https://docs.stripe.com/issuing/controls/spending-controls",
+    "https://docs.stripe.com/issuing/controls/real-time-authorizations",
+    "https://docs.stripe.com/crypto/onramp",
+    "https://docs.stripe.com/treasury/compliance"
+  ]
+}

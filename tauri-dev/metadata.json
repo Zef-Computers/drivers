@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "organization": "Tauri Community",
+  "date": "February 2026",
+  "abstract": "Comprehensive development skill covering Tauri v2 desktop and mobile app development with ~25 rules across 8 categories plus 9 reference guides covering commands/IPC, plugins, security, windows, mobile, distribution, config, testing, and performance.",
+  "references": [
+    "https://v2.tauri.app/",
+    "https://v2.tauri.app/develop/calling-rust/",
+    "https://v2.tauri.app/develop/plugins/",
+    "https://v2.tauri.app/security/",
+    "https://v2.tauri.app/security/capabilities/",
+    "https://v2.tauri.app/security/permissions/",
+    "https://v2.tauri.app/develop/window-customization/",
+    "https://v2.tauri.app/distribute/",
+    "https://v2.tauri.app/develop/configuration/",
+    "https://v2.tauri.app/develop/testing/",
+    "https://v2.tauri.app/start/create-project/",
+    "https://v2.tauri.app/develop/state-management/",
+    "https://v2.tauri.app/plugin/"
+  ]
+}

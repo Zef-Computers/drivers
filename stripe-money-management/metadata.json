@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "organization": "Stripe Skills",
+  "date": "February 2026",
+  "abstract": "Manage Stripe money flows: payouts, refunds, disputes, Radar fraud prevention, balance operations, and multi-currency handling. Covers standard/instant/manual payouts, full/partial refunds, dispute evidence submission, Radar rules and ML scoring, balance reconciliation, and zero-decimal/multi-currency charge formatting.",
+  "references": [
+    "https://docs.stripe.com/payouts",
+    "https://docs.stripe.com/refunds",
+    "https://docs.stripe.com/disputes",
+    "https://docs.stripe.com/radar",
+    "https://docs.stripe.com/balance",
+    "https://docs.stripe.com/currencies",
+    "https://docs.stripe.com/disputes/responding",
+    "https://docs.stripe.com/radar/rules",
+    "https://docs.stripe.com/radar/radar-session",
+    "https://docs.stripe.com/reports/balance"
+  ]
+}

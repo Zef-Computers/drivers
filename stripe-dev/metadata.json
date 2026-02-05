@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "organization": "Stripe Skills",
+  "date": "February 2026",
+  "abstract": "Master orchestrator for Stripe integration development. Routes to specialized skills covering payments, billing, connect, treasury, revenue, and money management. Includes cross-cutting patterns for webhooks, error handling, idempotency, and testing.",
+  "references": [
+    "https://docs.stripe.com",
+    "https://docs.stripe.com/payments",
+    "https://docs.stripe.com/billing",
+    "https://docs.stripe.com/connect",
+    "https://docs.stripe.com/treasury",
+    "https://docs.stripe.com/tax",
+    "https://docs.stripe.com/radar"
+  ]
+}

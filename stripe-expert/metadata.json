@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "organization": "Stripe Skills",
+  "date": "February 2026",
+  "abstract": "Stripe product expert and integration advisor. Guides users through choosing the right Stripe products, integration approaches, and architecture for their specific business model. Covers all 27+ Stripe products across payments, billing, connect, treasury, revenue, and money management. Maps business types (SaaS, marketplace, e-commerce, fintech, etc.) to recommended product stacks with pricing and implementation guidance.",
+  "references": [
+    "https://stripe.com/products",
+    "https://stripe.com/pricing",
+    "https://stripe.com/payments",
+    "https://stripe.com/billing",
+    "https://stripe.com/connect",
+    "https://stripe.com/treasury",
+    "https://stripe.com/tax",
+    "https://stripe.com/radar",
+    "https://stripe.com/issuing",
+    "https://stripe.com/terminal",
+    "https://stripe.com/identity",
+    "https://stripe.com/sigma",
+    "https://stripe.com/revenue-recognition",
+    "https://docs.stripe.com"
+  ]
+}

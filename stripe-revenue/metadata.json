@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "organization": "Stripe Skills",
+  "date": "February 2026",
+  "abstract": "Revenue Recognition (ASC 606/IFRS 15), Stripe Tax, Sigma SQL analytics, financial reporting, and data pipelines. Covers automatic tax calculation and collection across 100+ countries, revenue schedule management and deferred revenue tracking, custom SQL analytics with Sigma, financial report generation via the Report Runs API, and webhook-based data sync with reconciliation patterns.",
+  "references": [
+    "https://docs.stripe.com/revenue-recognition",
+    "https://docs.stripe.com/tax",
+    "https://docs.stripe.com/sigma",
+    "https://docs.stripe.com/reports",
+    "https://docs.stripe.com/reports/report-runs-api",
+    "https://docs.stripe.com/tax/registrations",
+    "https://docs.stripe.com/tax/tax-codes",
+    "https://docs.stripe.com/stripe-data-pipeline"
+  ]
+}

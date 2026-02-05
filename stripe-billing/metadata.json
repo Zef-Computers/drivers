@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "organization": "Stripe Skills",
+  "date": "February 2026",
+  "abstract": "Implement Stripe Billing for subscriptions, invoicing, and flexible pricing models. Covers subscription lifecycle management, usage-based billing, trials, customer portal, dunning and revenue recovery, proration, coupons, and subscription schedules. Provides both deep reference documentation and concise implementation rules for building production-ready billing systems.",
+  "references": [
+    "https://docs.stripe.com/billing",
+    "https://docs.stripe.com/billing/subscriptions/overview",
+    "https://docs.stripe.com/billing/subscriptions/usage-based",
+    "https://docs.stripe.com/billing/subscriptions/trials",
+    "https://docs.stripe.com/invoicing",
+    "https://docs.stripe.com/customer-management/portal-deep-links",
+    "https://docs.stripe.com/billing/revenue-recovery",
+    "https://docs.stripe.com/billing/subscriptions/coupons",
+    "https://docs.stripe.com/billing/subscriptions/prorations",
+    "https://docs.stripe.com/billing/subscriptions/subscription-schedules",
+    "https://docs.stripe.com/billing/prices-guide",
+    "https://docs.stripe.com/webhooks"
+  ]
+}

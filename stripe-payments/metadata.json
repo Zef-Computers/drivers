@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "organization": "Stripe Skills",
+  "date": "February 2026",
+  "abstract": "Comprehensive Stripe payment acceptance guide covering Payment Intents, Checkout Sessions, Payment Element, Payment Links, payment methods, 3D Secure/SCA, error handling, and webhook integration. Provides both deep reference documentation and concise implementation rules for building production-ready payment flows.",
+  "references": [
+    "https://docs.stripe.com/payments",
+    "https://docs.stripe.com/payments/payment-intents",
+    "https://docs.stripe.com/payments/checkout",
+    "https://docs.stripe.com/payments/payment-element",
+    "https://docs.stripe.com/payment-links",
+    "https://docs.stripe.com/payments/payment-methods",
+    "https://docs.stripe.com/payments/3d-secure",
+    "https://docs.stripe.com/error-handling",
+    "https://docs.stripe.com/webhooks",
+    "https://docs.stripe.com/stripe-js",
+    "https://docs.stripe.com/payments/accept-a-payment",
+    "https://docs.stripe.com/payments/save-and-reuse"
+  ]
+}
